@@ -1,55 +1,223 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Politique de confidentialité - Brut en Net</title>
+  <title>Politique de Confidentialit&eacute; — Brut &agrave; Net - Salaire FR</title>
   <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-      background-color: #f0f4f8; /* Bleu clair Apple */
-      color: #1d1d1f; /* Texte sombre simple */
+    * {
       margin: 0;
       padding: 0;
+      box-sizing: border-box;
     }
-    .container {
-      max-width: 700px;
-      margin: 0 auto;
-      padding: 40px 20px;
-    }
-    h1 {
-      text-align: center;
-      color: #007aff; /* Bleu Apple */
-      font-size: 28px;
-      margin-bottom: 30px;
-    }
-    p {
-      font-size: 17px;
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: #F2F2F7;
+      color: #000000;
       line-height: 1.6;
-      margin-bottom: 20px;
+      padding: 0;
     }
+
+    header {
+      background: linear-gradient(135deg, #007AFF, #34AAFF);
+      color: #FFFFFF;
+      padding: 48px 24px 36px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 15px;
+      opacity: 0.85;
+    }
+
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 32px 24px 64px;
+    }
+
+    section {
+      background-color: #FFFFFF;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #007AFF;
+      margin-bottom: 12px;
+    }
+
+    p, li {
+      font-size: 15px;
+      color: #3C3C43;
+    }
+
+    p + p {
+      margin-top: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
     a {
-      color: #007aff;
+      color: #007AFF;
       text-decoration: none;
     }
+
     a:hover {
       text-decoration: underline;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: #34C759;
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      color: #8E8E93;
+    }
+
+    .update-date {
+      font-size: 13px;
+      color: #8E8E93;
+      margin-top: 6px;
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <h1>Politique de confidentialité</h1>
-    
-    <p>L’application <strong>Brut en Net - Simulateur Salaire</strong> ne collecte aucune donnée personnelle.</p>
-    
-    <p>Tous les calculs de salaire <strong>brut → net</strong> sont effectués directement sur votre appareil.</p>
-    
-    <p>Aucune information n’est stockée ni partagée avec des tiers.</p>
-    
-    <p>Pour toute question ou demande, vous pouvez nous contacter à : <a href="mailto:hichame.code@gmail.com">hichame.code@gmail.com</a></p>
-    
-    <p>Merci d’utiliser <strong>Brut en Net</strong> !</p>
-  </div>
+
+  <header>
+    <h1>Brut &agrave; Net - Salaire FR</h1>
+    <p>Politique de Confidentialit&eacute;</p>
+  </header>
+
+  <main>
+
+    <section>
+      <span class="badge">Aucune donn&eacute;e collect&eacute;e</span>
+      <h2>Introduction</h2>
+      <p>
+        Nous prenons votre vie priv&eacute;e tr&egrave;s au s&eacute;rieux. L'application
+        <strong>Brut &agrave; Net - Salaire FR</strong> a &eacute;t&eacute; con&ccedil;ue
+        dans un souci de simplicit&eacute; et de respect total de vos donn&eacute;es personnelles.
+      </p>
+      <p>
+        Cette politique de confidentialit&eacute; d&eacute;crit nos pratiques en mati&egrave;re de
+        collecte, d'utilisation et de protection des informations lorsque vous utilisez notre application.
+      </p>
+    </section>
+
+    <section>
+      <h2>Donn&eacute;es collect&eacute;es</h2>
+      <p>
+        <strong>Aucune donn&eacute;e personnelle n'est collect&eacute;e.</strong>
+      </p>
+      <p>
+        L'application fonctionne enti&egrave;rement en local sur votre appareil. Les montants que vous
+        saisissez ne sont ni stock&eacute;s, ni envoy&eacute;s, ni partag&eacute;s avec un serveur
+        distant ou un tiers. Il n'y a aucune base de donn&eacute;es, aucun compte utilisateur et aucun
+        syst&egrave;me de suivi (tracking).
+      </p>
+    </section>
+
+    <section>
+      <h2>Fonctionnement de l'application</h2>
+      <p>
+        Brut &agrave; Net - Salaire FR est un convertisseur de salaire brut en net
+        (et inversement) pour la France. L'ensemble des calculs s'effectue directement
+        sur votre appareil, sans aucune connexion internet requise :
+      </p>
+      <ul>
+        <li>Aucune transmission de donn&eacute;es vers des serveurs externes</li>
+        <li>Aucun stockage persistant des montants saisis</li>
+        <li>Aucune cr&eacute;ation de compte ou identification demand&eacute;e</li>
+        <li>Aucun cookie, aucun identifiant publicitaire, aucun pixel de suivi</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Autorisations</h2>
+      <p>
+        L'application ne demande aucune autorisation sp&eacute;ciale sur votre appareil.
+        Elle n'acc&egrave;de ni &agrave; votre cam&eacute;ra, ni &agrave; vos contacts,
+        ni &agrave; votre localisation, ni &agrave; aucune autre donn&eacute;e de votre t&eacute;l&eacute;phone.
+      </p>
+    </section>
+
+    <section>
+      <h2>Services tiers</h2>
+      <p>
+        L'application n'int&egrave;gre actuellement aucun service tiers (analytics,
+        publicit&eacute;, r&eacute;seaux sociaux, etc.). Si cela venait &agrave; &eacute;voluer
+        dans une future mise &agrave; jour, cette politique de confidentialit&eacute; serait mise
+        &agrave; jour en cons&eacute;quence et vous en seriez inform&eacute;(e).
+      </p>
+    </section>
+
+    <section>
+      <h2>S&eacute;curit&eacute;</h2>
+      <p>
+        Puisqu'aucune donn&eacute;e n'est collect&eacute;e ou transmise, il n'existe aucun
+        risque de fuite de donn&eacute;es li&eacute; &agrave; l'utilisation de cette application.
+        Vos informations restent exclusivement sur votre appareil, le temps de votre session.
+      </p>
+    </section>
+
+    <section>
+      <h2>Modifications de cette politique</h2>
+      <p>
+        Nous nous r&eacute;servons le droit de mettre &agrave; jour cette politique de
+        confidentialit&eacute;. Toute modification sera publi&eacute;e sur cette page avec
+        une date de mise &agrave; jour actualis&eacute;e. Nous vous encourageons &agrave;
+        consulter r&eacute;guli&egrave;rement cette page.
+      </p>
+      <p class="update-date">Derni&egrave;re mise &agrave; jour : 17 mars 2026</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>
+        Si vous avez des questions ou des pr&eacute;occupations concernant cette politique
+        de confidentialit&eacute;, vous pouvez nous contacter &agrave; l'adresse suivante :
+      </p>
+      <p>
+        <a href="mailto:hichame.code@gmail.com">hichame.code@gmail.com</a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    &copy; 2026 Brut &agrave; Net - Salaire FR. Tous droits r&eacute;serv&eacute;s.
+  </footer>
+
 </body>
 </html>
